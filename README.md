@@ -33,7 +33,9 @@
 ## 파일 구조
 폴더 없이 모든 파일(HTML 7개, style.css, JS 5개, 사진)을 저장소 맨 위에 그대로 올립니다.
 
-## 사진
+## 사진 · 그림
+- `ill-hiking.svg`, `ill-game.svg`, `ill-devices.svg`, `ill-campus.svg` — 직접 그린 일러스트
+- `hansung.jpg` — 직접 찍은 한성대 사진을 이 이름으로 올리면 학과소개의 캠퍼스 그림 대신 자동으로 표시
 - `profile1.jpg` — 원본 증명사진 (현재 본인 사진 적용됨)
 - `profile2.jpg` — 밝기·색감 보정 사진 (사진 클릭 시 전환)
 

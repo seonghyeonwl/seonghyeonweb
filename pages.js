@@ -14,6 +14,17 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // 학과소개: 저장소에 hansung.jpg가 있으면 일러스트 대신 실제 사진으로 교체 (load)
+  const campus = document.getElementById("campusPhoto");
+  if (campus) {
+    const real = new Image();
+    real.addEventListener("load", function () {
+      campus.src = real.src;
+      document.getElementById("campusCaption").textContent = "한성대학교 캠퍼스";
+    });
+    real.src = campus.dataset.photo;
+  }
+
   // 링크: 사이트 이름 검색 (input)
   const linkSearch = document.getElementById("linkSearch");
   if (linkSearch) {

@@ -269,3 +269,9 @@ table.timetable { width: 100%; border-collapse: collapse; text-align: center; }
   .theme-toggle { position: static; margin-top: 12px; }
   .site-nav a { padding: 10px 8px; font-size: 0.88rem; }
 }
+
+/* ---------- 일러스트 / 사진 ---------- */
+.figure { display: block; width: 100%; max-width: 560px; height: auto; aspect-ratio: 2 / 1; object-fit: cover; margin-left: auto !important; margin-right: auto !important; border-radius: 8px; margin: 0 0 14px; border: 1px solid var(--border); background: var(--primary-light); }
+.figure-box { margin: 0 0 14px; }
+.figure-box .figure { margin-bottom: 6px; }
+.figure-box figcaption { text-align: center; }
