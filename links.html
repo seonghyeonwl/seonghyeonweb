@@ -9,20 +9,24 @@
 </head>
 <body>
   <header class="site-header">
+    <div class="term-prompt" aria-hidden="true">guest@sunghyun:~/links$ cat links.html</div>
     <h1>자주 가는 사이트</h1>
     <p>공부하고 정보를 찾을 때 자주 방문하는 곳</p>
-    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+    <div class="header-tools">
+      <button type="button" id="termToggle" class="theme-toggle">&gt;_ 터미널 모드</button>
+      <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+    </div>
   </header>
 
   <nav class="site-nav">
-    <a href="index.html">소개</a>
-    <a href="interests.html">관심사</a>
-    <a href="major.html">학과소개</a>
-    <a href="career.html">하는 일</a>
-    <a href="timetable.html">시간표</a>
-    <a href="links.html" class="active" aria-current="page">자주 가는 사이트</a>
-    <a href="signup.html">회원가입</a>
-    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+    <a href="index.html" data-term="~">소개</a>
+    <a href="interests.html" data-term="~/interests">관심사</a>
+    <a href="major.html" data-term="~/major">학과소개</a>
+    <a href="career.html" data-term="~/career">하는 일</a>
+    <a href="timetable.html" data-term="~/timetable">시간표</a>
+    <a href="links.html" data-term="~/links" class="active" aria-current="page">자주 가는 사이트</a>
+    <a href="signup.html" data-term="~/signup">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" data-term="ssh hansung.ac.kr" target="_blank" rel="noopener">한성대 홈페이지</a>
   </nav>
 
   <div id="greeting" class="greeting" role="status">
@@ -47,7 +51,12 @@
   </main>
 
   <footer class="site-footer">
-    Copyright 2026. 김성현(2406005). All rights reserved.
+    <div class="foot-links">
+      <a href="index.html">소개</a><a href="timetable.html">시간표</a><a href="signup.html">회원가입</a>
+      <a href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교 ↗</a>
+    </div>
+    <div>📧 tjdgus9546@naver.com · 📍 서울시</div>
+    <div>Copyright 2026. 김성현(2406005). All rights reserved.</div>
   </footer>
 
   <script src="common.js"></script>

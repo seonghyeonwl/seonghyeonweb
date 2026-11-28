@@ -18,6 +18,9 @@
 ## 폼 입력 요소 (서로 다른 종류 10가지 이상)
 `text`, `password`, `email`, `tel`, `date`, `radio`(성별·학년), `checkbox`(관심 분야·약관), `select`, `file`, `textarea`, `submit`, `reset`
 
+## 터미널 모드 (서버 관리자 콘셉트)
+헤더의 `>_ 터미널 모드` 버튼, 키보드 ` 키, 또는 웹 터미널의 `mode` 명령으로 사이트 전체를 터미널 테마로 바꿉니다. 웹 터미널에서는 `ls`, `cd signup`처럼 페이지를 이동할 수 있습니다.
+
 ## JavaScript 이벤트
 | 이벤트 | 위치 | 동작 |
 |---|---|---|
@@ -28,6 +31,7 @@
 | `keydown` | timetable | 과목명 검색, Esc로 초기화 |
 | `load` | 전체 / career | 시간대별 인사말 + 방문 횟수, 역량 막대 애니메이션 |
 | `input` | signup / links | 비밀번호 강도 표시, 사이트 검색 |
+| `scroll` | 전체 | 스크롤 진행바, 맨 위로 버튼 |
 | `reset` | signup | 오류 메시지 초기화 |
 
 ## 파일 구조

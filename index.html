@@ -9,20 +9,24 @@
 </head>
 <body>
   <header class="site-header">
+    <div class="term-prompt" aria-hidden="true">guest@sunghyun:~$ cat index.html</div>
     <h1>김성현의 소개 페이지</h1>
     <p>CS와 AI를 배우고 있는 한성대학교 학생입니다.</p>
-    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+    <div class="header-tools">
+      <button type="button" id="termToggle" class="theme-toggle">&gt;_ 터미널 모드</button>
+      <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+    </div>
   </header>
 
   <nav class="site-nav">
-    <a href="index.html" class="active" aria-current="page">소개</a>
-    <a href="interests.html">관심사</a>
-    <a href="major.html">학과소개</a>
-    <a href="career.html">하는 일</a>
-    <a href="timetable.html">시간표</a>
-    <a href="links.html">자주 가는 사이트</a>
-    <a href="signup.html">회원가입</a>
-    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+    <a href="index.html" data-term="~" class="active" aria-current="page">소개</a>
+    <a href="interests.html" data-term="~/interests">관심사</a>
+    <a href="major.html" data-term="~/major">학과소개</a>
+    <a href="career.html" data-term="~/career">하는 일</a>
+    <a href="timetable.html" data-term="~/timetable">시간표</a>
+    <a href="links.html" data-term="~/links">자주 가는 사이트</a>
+    <a href="signup.html" data-term="~/signup">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" data-term="ssh hansung.ac.kr" target="_blank" rel="noopener">한성대 홈페이지</a>
   </nav>
 
   <div id="greeting" class="greeting" role="status">
@@ -33,24 +37,48 @@
   <main>
 
     <section class="card">
-      <h2>자기소개</h2>
-      <div class="intro">
+      <div class="hero">
         <div class="photo-box">
-          <img id="profilePhoto" class="profile-photo" src="profile1.jpg" alt="김성현 프로필 사진">
+          <div class="photo-ring">
+            <img id="profilePhoto" class="profile-photo" src="profile1.jpg" alt="김성현 프로필 사진">
+          </div>
           <div id="photoCaption" class="photo-caption">증명사진 (클릭하면 전환)</div>
-          <button type="button" id="photoSwitch" class="btn small" style="margin-top:8px">사진 전환</button>
+          <button type="button" id="photoSwitch" class="btn small" style="margin-top:6px">📷 사진 전환</button>
         </div>
         <div>
-          <p>안녕하세요, <strong>김성현</strong>입니다. 컴퓨터공학과 인공지능을 공부하며 데브옵스 엔지니어와
-          서버 관리자를 꿈꾸고 있습니다. 서비스가 멈추지 않고 안정적으로 돌아가도록 서버를 관리하고,
-          개발부터 배포까지의 과정을 자동화하는 일에 관심이 많습니다.</p>
-          <p class="muted">이 사이트는 HTML · CSS · JavaScript로 직접 만들고 GitHub Pages로 배포했습니다.</p>
+          <div class="hero-hello">HELLO, WORLD! 👋</div>
+          <div class="hero-name">김성현 <span class="muted" style="font-size:1rem;font-weight:600">2406005</span></div>
+          <div class="hero-role">미래의 <span id="typing" class="typing"></span></div>
+          <p>컴퓨터공학과 인공지능을 공부하며 데브옵스 엔지니어와 서버 관리자를 꿈꾸고 있습니다.
+          서비스가 멈추지 않고 안정적으로 돌아가도록 서버를 관리하고, 개발부터 배포까지의 과정을
+          자동화하는 일에 관심이 많습니다.</p>
+          <div class="chips">
+            <span class="chip">🎓 한성대학교</span><span class="chip">💻 컴퓨터공학 · AI</span><span class="chip">⛰️ 등산 러버</span><span class="chip">🛠️ DevOps 지망</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn" href="career.html">나의 로드맵 보기</a>
+            <a class="btn outline" href="#terminal">터미널로 알아보기</a>
+          </div>
         </div>
       </div>
     </section>
 
+    <section class="card" id="terminal">
+      <h2>🖥️ 웹 터미널로 나를 알아보기</h2>
+      <p class="muted">서버 관리자를 꿈꾸는 만큼, 자기소개도 터미널로! 명령어를 입력하고 Enter를 눌러 보세요. <code>cd signup</code>처럼 페이지 이동도 됩니다. (↑ 키: 이전 명령)</p>
+      <div class="terminal">
+        <div class="terminal-bar"><span></span><span></span><span></span><em>guest@sunghyun: ~</em></div>
+        <pre id="termOut" class="terminal-out"></pre>
+        <div class="terminal-line">guest@sunghyun:~$<input id="termInput" type="text" autocomplete="off" spellcheck="false" aria-label="터미널 명령 입력"></div>
+      </div>
+      <div class="cmd-chips">
+        <button type="button">help</button><button type="button">whoami</button><button type="button">skills</button>
+        <button type="button">hobby</button><button type="button">contact</button><button type="button">ls</button><button type="button">mode</button>
+      </div>
+    </section>
+
     <section class="card">
-      <h2>기본 정보</h2>
+      <h2>📇 기본 정보</h2>
       <table class="info-table">
         <tr><th>이름</th><td>김성현</td></tr>
         <tr><th>학번</th><td>2406005</td></tr>
@@ -63,17 +91,17 @@
     </section>
 
     <section class="card">
-      <h2>둘러보기</h2>
+      <h2>🧭 둘러보기</h2>
       <div class="grid four">
-        <a class="card mini-card" href="interests.html"><span class="icon">⛰️</span><strong>관심사</strong><span class="muted">등산 · 게임 · IT 기기</span></a>
-        <a class="card mini-card" href="major.html"><span class="icon">🎓</span><strong>학과소개</strong><span class="muted">컴퓨터공학 · AI</span></a>
-        <a class="card mini-card" href="career.html"><span class="icon">🛠️</span><strong>하는 일</strong><span class="muted">데브옵스 로드맵</span></a>
-        <a class="card mini-card" href="timetable.html"><span class="icon">📅</span><strong>시간표</strong><span class="muted">이번 학기 6과목</span></a>
+        <a class="card mini-card" href="interests.html"><span class="icon-badge">⛰️</span><strong>관심사</strong><span class="muted">등산 · 게임 · IT 기기</span><br><span class="go">보러 가기 →</span></a>
+        <a class="card mini-card" href="major.html"><span class="icon-badge">🎓</span><strong>학과소개</strong><span class="muted">컴퓨터공학 · AI</span><br><span class="go">보러 가기 →</span></a>
+        <a class="card mini-card" href="career.html"><span class="icon-badge">🛠️</span><strong>하는 일</strong><span class="muted">데브옵스 로드맵</span><br><span class="go">보러 가기 →</span></a>
+        <a class="card mini-card" href="timetable.html"><span class="icon-badge">📅</span><strong>시간표</strong><span class="muted">이번 학기 6과목</span><br><span class="go">보러 가기 →</span></a>
       </div>
     </section>
 
     <section class="card center">
-      <h2>함께해요</h2>
+      <h2 style="justify-content:center">🤝 함께해요</h2>
       <p>회원으로 가입하고 소식을 받아 보세요.</p>
       <a class="btn" href="signup.html">회원가입 하러 가기</a>
     </section>
@@ -81,7 +109,12 @@
   </main>
 
   <footer class="site-footer">
-    Copyright 2026. 김성현(2406005). All rights reserved.
+    <div class="foot-links">
+      <a href="index.html">소개</a><a href="timetable.html">시간표</a><a href="signup.html">회원가입</a>
+      <a href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교 ↗</a>
+    </div>
+    <div>📧 tjdgus9546@naver.com · 📍 서울시</div>
+    <div>Copyright 2026. 김성현(2406005). All rights reserved.</div>
   </footer>
 
   <script src="common.js"></script>
