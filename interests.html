@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>취미와 관심사 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>취미와 관심사</h1>
+    <p>쉬는 시간에는 이런 것들을 좋아합니다.</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">소개</a>
+    <a href="interests.html" class="active" aria-current="page">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html">하는 일</a>
+    <a href="timetable.html">시간표</a>
+    <a href="links.html">자주 가는 사이트</a>
+    <a href="signup.html">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>⛰️ 등산</h2>
+      <p>주말에 산에 오르며 머리를 비우는 시간을 좋아합니다. 정상에 도착했을 때의 성취감이 공부와 일에도 좋은 에너지가 됩니다.</p>
+      <span class="tag">체력 관리</span><span class="tag">리프레시</span><span class="tag">서울 근교 산</span>
+      <div><button type="button" class="btn small gray" data-toggle="hobby1" style="margin-top:10px">자세히 보기 ▼</button></div>
+      <div id="hobby1" class="hobby-detail">한 걸음씩 꾸준히 오르면 결국 정상에 닿는다는 점이 공부와 닮았다고 생각합니다. 서버 운영처럼 꾸준함이 중요한 일에도 이 습관이 도움이 됩니다.</div>
+    </section>
+
+    <section class="card">
+      <h2>🎮 게임</h2>
+      <p>게임을 즐기면서 자연스럽게 "이 게임 서버는 어떻게 수많은 접속을 버틸까?" 같은 궁금증이 생겼고, 서버와 인프라 분야에 관심을 갖게 된 계기가 되었습니다.</p>
+      <span class="tag">온라인 게임</span><span class="tag">게임 서버</span><span class="tag">네트워크</span>
+      <div><button type="button" class="btn small gray" data-toggle="hobby2" style="margin-top:10px">자세히 보기 ▼</button></div>
+      <div id="hobby2" class="hobby-detail">접속 지연(핑), 서버 점검, 대규모 업데이트 같은 경험이 데브옵스와 직접 연결되는 주제라서 게임을 할 때도 기술적인 관점으로 보게 됩니다.</div>
+    </section>
+
+    <section class="card">
+      <h2>💻 IT 기기 (관심사)</h2>
+      <p>새로 나오는 노트북, 스마트폰, 미니 PC, 네트워크 장비 등을 살펴보고 비교하는 것을 좋아합니다.</p>
+      <span class="tag">하드웨어</span><span class="tag">홈서버</span><span class="tag">신제품 리뷰</span>
+      <div><button type="button" class="btn small gray" data-toggle="hobby3" style="margin-top:10px">자세히 보기 ▼</button></div>
+      <div id="hobby3" class="hobby-detail">기기의 사양을 이해하는 것은 서버 자원(CPU, 메모리, 디스크)을 관리하는 데에도 기본이 되는 지식이라 꾸준히 관심을 두고 있습니다.</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

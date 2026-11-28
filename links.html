@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>자주 가는 사이트 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>자주 가는 사이트</h1>
+    <p>공부하고 정보를 찾을 때 자주 방문하는 곳</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">소개</a>
+    <a href="interests.html">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html">하는 일</a>
+    <a href="timetable.html">시간표</a>
+    <a href="links.html" class="active" aria-current="page">자주 가는 사이트</a>
+    <a href="signup.html">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>🔗 자주 가는 사이트</h2>
+      <div class="toolbar"><input type="search" id="linkSearch" placeholder="사이트 이름 검색" aria-label="사이트 검색"></div>
+      <ul class="link-list">
+        <li>🏫 <a href="https://www.hansung.ac.kr" target="_blank" rel="noopener">한성대학교</a> <span class="muted">— 학교 공지와 학사 일정</span></li>
+        <li>🟢 <a href="https://www.naver.com" target="_blank" rel="noopener">네이버</a> <span class="muted">— 뉴스와 검색</span></li>
+        <li>🔎 <a href="https://www.google.com" target="_blank" rel="noopener">구글</a> <span class="muted">— 기술 자료 검색</span></li>
+        <li>🐙 <a href="https://github.com" target="_blank" rel="noopener">깃허브</a> <span class="muted">— 코드 저장소와 이 사이트 배포</span></li>
+        <li>📘 <a href="https://developer.mozilla.org/ko/" target="_blank" rel="noopener">MDN Web Docs</a> <span class="muted">— HTML · CSS · JS 공식 문서</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

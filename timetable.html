@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>이번 학기 시간표 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>이번 학기 시간표</h1>
+    <p>2026학년도 2학기 수강 과목</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">소개</a>
+    <a href="interests.html">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html">하는 일</a>
+    <a href="timetable.html" class="active" aria-current="page">시간표</a>
+    <a href="links.html">자주 가는 사이트</a>
+    <a href="signup.html">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>📅 시간표</h2>
+      <div class="toolbar">
+        <label for="typeFilter" class="muted">수업 방식</label>
+        <select id="typeFilter">
+          <option value="all">전체 보기</option>
+          <option value="sat">토요일 대면 수업</option>
+          <option value="online">온라인 수업</option>
+        </select>
+        <input type="search" id="subjectSearch" placeholder="과목명 검색 (Esc: 지우기)" aria-label="과목명 검색">
+      </div>
+      <table class="timetable">
+        <thead><tr><th>과목</th><th>요일</th><th>시간</th></tr></thead>
+        <tbody id="timetableBody">
+          <tr data-subject="웹프로그래밍" data-type="online" data-hours="0"><td>웹프로그래밍</td><td colspan="2">온라인 수업<span class="badge">ONLINE</span></td></tr>
+          <tr data-subject="웹프레임워크1" data-type="sat" data-hours="1"><td>웹프레임워크1</td><td>토요일</td><td>09:00 ~ 10:00</td></tr>
+          <tr data-subject="자연어처리" data-type="sat" data-hours="1"><td>자연어처리</td><td>토요일</td><td>10:00 ~ 11:00</td></tr>
+          <tr data-subject="컴퓨터비전" data-type="sat" data-hours="1"><td>컴퓨터비전</td><td>토요일</td><td>11:00 ~ 12:00</td></tr>
+          <tr data-subject="AI 3D" data-type="sat" data-hours="1"><td>AI 3D</td><td>토요일</td><td>14:00 ~ 15:00</td></tr>
+          <tr data-subject="오픈소스소프트웨어" data-type="sat" data-hours="2"><td>오픈소스소프트웨어</td><td>토요일</td><td>15:00 ~ 17:00</td></tr>
+        </tbody>
+      </table>
+      <p id="filterStatus" class="muted" style="margin-top:10px"></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/timetable.js"></script>
+</body>
+</html>

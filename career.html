@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>하는 일 · 목표 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>하는 일 · 목표</h1>
+    <p>지금 하는 일과 데브옵스 엔지니어가 되기 위한 로드맵</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">소개</a>
+    <a href="interests.html">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html" class="active" aria-current="page">하는 일</a>
+    <a href="timetable.html">시간표</a>
+    <a href="links.html">자주 가는 사이트</a>
+    <a href="signup.html">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>🛠️ 지금 하는 일</h2>
+      <ul>
+        <li><strong>한성대학교 재학</strong> (학번 2406005) — 컴퓨터공학 · 인공지능 학습</li>
+        <li><strong>개인 프로젝트</strong> — 이 소개 웹사이트를 직접 제작하고 GitHub Pages로 배포</li>
+        <li><strong>자기 학습</strong> — 서버 관리와 배포 자동화(데브옵스) 분야 공부</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>🗺️ 데브옵스 엔지니어 로드맵</h2>
+      <ul class="timeline">
+        <li class="now"><div class="when">현재</div><strong>웹 기초 · 프로그래밍</strong><br>HTML, CSS, JavaScript, 웹 프레임워크</li>
+        <li><div class="when">다음 단계</div><strong>리눅스 · 네트워크</strong><br>리눅스 명령어, 서버 설정, TCP/IP와 HTTP</li>
+        <li><div class="when">다음 단계</div><strong>Git · CI/CD</strong><br>GitHub Actions로 테스트와 배포 자동화</li>
+        <li><div class="when">다음 단계</div><strong>컨테이너 · 클라우드</strong><br>Docker, Kubernetes, 클라우드 서비스</li>
+        <li><div class="when">목표</div><strong>데브옵스 엔지니어 / 서버 관리자</strong><br>멈추지 않는 서비스를 만드는 엔지니어</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>📈 학습 진행도 (자가 평가)</h2>
+      <div class="skill"><div>HTML / CSS</div><div class="bar"><span data-level="70"></span></div></div>
+      <div class="skill"><div>JavaScript</div><div class="bar"><span data-level="50"></span></div></div>
+      <div class="skill"><div>Git / GitHub</div><div class="bar"><span data-level="45"></span></div></div>
+      <div class="skill"><div>Linux / 서버</div><div class="bar"><span data-level="30"></span></div></div>
+      <div class="skill"><div>AI (자연어처리 · 컴퓨터비전)</div><div class="bar"><span data-level="35"></span></div></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>김성현의 소개 페이지 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>김성현의 소개 페이지</h1>
+    <p>CS와 AI를 배우고 있는 한성대학교 학생입니다.</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html" class="active" aria-current="page">소개</a>
+    <a href="interests.html">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html">하는 일</a>
+    <a href="timetable.html">시간표</a>
+    <a href="links.html">자주 가는 사이트</a>
+    <a href="signup.html">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>자기소개</h2>
+      <div class="intro">
+        <div class="photo-box">
+          <img id="profilePhoto" class="profile-photo" src="images/profile1.jpg" alt="김성현 프로필 사진">
+          <div id="photoCaption" class="photo-caption">증명사진 (클릭하면 전환)</div>
+          <button type="button" id="photoSwitch" class="btn small" style="margin-top:8px">사진 전환</button>
+        </div>
+        <div>
+          <p>안녕하세요, <strong>김성현</strong>입니다. 컴퓨터공학과 인공지능을 공부하며 데브옵스 엔지니어와
+          서버 관리자를 꿈꾸고 있습니다. 서비스가 멈추지 않고 안정적으로 돌아가도록 서버를 관리하고,
+          개발부터 배포까지의 과정을 자동화하는 일에 관심이 많습니다.</p>
+          <p class="muted">이 사이트는 HTML · CSS · JavaScript로 직접 만들고 GitHub Pages로 배포했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>기본 정보</h2>
+      <table class="info-table">
+        <tr><th>이름</th><td>김성현</td></tr>
+        <tr><th>학번</th><td>2406005</td></tr>
+        <tr><th>소속</th><td>한성대학교</td></tr>
+        <tr><th>생년월일</th><td>1994년 4월 11일 (940411)</td></tr>
+        <tr><th>전화번호</th><td>010-1234-5678</td></tr>
+        <tr><th>이메일</th><td><a href="mailto:tjdgus9546@naver.com">tjdgus9546@naver.com</a></td></tr>
+        <tr><th>주소</th><td>서울시</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>둘러보기</h2>
+      <div class="grid four">
+        <a class="card mini-card" href="interests.html"><span class="icon">⛰️</span><strong>관심사</strong><span class="muted">등산 · 게임 · IT 기기</span></a>
+        <a class="card mini-card" href="major.html"><span class="icon">🎓</span><strong>학과소개</strong><span class="muted">컴퓨터공학 · AI</span></a>
+        <a class="card mini-card" href="career.html"><span class="icon">🛠️</span><strong>하는 일</strong><span class="muted">데브옵스 로드맵</span></a>
+        <a class="card mini-card" href="timetable.html"><span class="icon">📅</span><strong>시간표</strong><span class="muted">이번 학기 6과목</span></a>
+      </div>
+    </section>
+
+    <section class="card center">
+      <h2>함께해요</h2>
+      <p>회원으로 가입하고 소식을 받아 보세요.</p>
+      <a class="btn" href="signup.html">회원가입 하러 가기</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

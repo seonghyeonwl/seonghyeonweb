@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="김성현 (2406005)">
+  <title>회원가입 | 김성현 2406005</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>회원가입</h1>
+    <p>* 표시는 필수 입력 항목입니다</p>
+    <button type="button" id="themeToggle" class="theme-toggle">🌙 다크 모드</button>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">소개</a>
+    <a href="interests.html">관심사</a>
+    <a href="major.html">학과소개</a>
+    <a href="career.html">하는 일</a>
+    <a href="timetable.html">시간표</a>
+    <a href="links.html">자주 가는 사이트</a>
+    <a href="signup.html" class="active" aria-current="page">회원가입</a>
+    <a href="https://www.hansung.ac.kr" class="external" target="_blank" rel="noopener">한성대 홈페이지</a>
+  </nav>
+
+  <div id="greeting" class="greeting" role="status">
+    <span class="greeting-text"></span>
+    <button type="button" aria-label="인사말 닫기">✕</button>
+  </div>
+
+  <main>
+
+    <section class="card">
+      <h2>가입 정보 입력</h2>
+      <p class="muted">과제 시연용: <button type="button" id="fillMine" class="btn small gray">내 정보로 채우기</button></p>
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="userId">아이디<span class="required">*</span></label>
+          <input type="text" id="userId" name="userId" class="form-control" placeholder="영문, 숫자 4~12자">
+          <div class="error-msg" id="err-userId"></div>
+        </div>
+        <div class="form-group">
+          <label for="userName">이름<span class="required">*</span></label>
+          <input type="text" id="userName" name="userName" class="form-control" placeholder="이름을 입력하세요">
+          <div class="error-msg" id="err-userName"></div>
+        </div>
+        <div class="form-group">
+          <label for="studentId">학번<span class="required">*</span></label>
+          <input type="text" id="studentId" name="studentId" class="form-control" placeholder="예: 2406005" inputmode="numeric" maxlength="7">
+          <div class="error-msg" id="err-studentId"></div>
+        </div>
+        <div class="form-group">
+          <label for="password">비밀번호<span class="required">*</span></label>
+          <input type="password" id="password" name="password" class="form-control" placeholder="8자 이상 입력하세요">
+          <div class="strength" id="pwStrength"></div>
+          <div class="error-msg" id="err-password"></div>
+        </div>
+        <div class="form-group">
+          <label for="passwordCheck">비밀번호 확인<span class="required">*</span></label>
+          <input type="password" id="passwordCheck" name="passwordCheck" class="form-control" placeholder="비밀번호를 한 번 더 입력하세요">
+          <div class="error-msg" id="err-passwordCheck"></div>
+        </div>
+        <div class="form-group">
+          <label for="email">이메일<span class="required">*</span></label>
+          <input type="email" id="email" name="email" class="form-control" placeholder="example@email.com">
+          <div class="error-msg" id="err-email"></div>
+        </div>
+        <div class="form-group">
+          <label for="phone">전화번호</label>
+          <input type="tel" id="phone" name="phone" class="form-control" placeholder="010-1234-5678">
+          <div class="error-msg" id="err-phone"></div>
+        </div>
+        <div class="form-group">
+          <label for="birth">생년월일</label>
+          <input type="date" id="birth" name="birth" class="form-control">
+        </div>
+        <div class="form-group">
+          <span class="label">성별<span class="required">*</span></span>
+          <div class="options">
+            <label><input type="radio" name="gender" value="male"> 남성</label>
+            <label><input type="radio" name="gender" value="female"> 여성</label>
+            <label><input type="radio" name="gender" value="none"> 선택 안 함</label>
+          </div>
+          <div class="error-msg" id="err-gender"></div>
+        </div>
+        <div class="form-group">
+          <span class="label">학년<span class="required">*</span></span>
+          <div class="options">
+            <label><input type="radio" name="grade" value="1"> 1학년</label>
+            <label><input type="radio" name="grade" value="2"> 2학년</label>
+            <label><input type="radio" name="grade" value="3"> 3학년</label>
+            <label><input type="radio" name="grade" value="4"> 4학년</label>
+          </div>
+          <div class="error-msg" id="err-grade"></div>
+        </div>
+        <div class="form-group">
+          <span class="label">관심 분야<span class="required">*</span> <span class="muted">(1개 이상)</span></span>
+          <div class="options">
+            <label><input type="checkbox" name="interest" value="web"> 웹 개발</label>
+            <label><input type="checkbox" name="interest" value="devops"> 데브옵스 · 서버</label>
+            <label><input type="checkbox" name="interest" value="ai"> 인공지능</label>
+            <label><input type="checkbox" name="interest" value="design"> 디자인</label>
+            <label><input type="checkbox" name="interest" value="game"> 게임</label>
+          </div>
+          <div class="error-msg" id="err-interest"></div>
+        </div>
+        <div class="form-group">
+          <label for="region">거주 지역</label>
+          <select id="region" name="region" class="form-control">
+            <option value="">지역을 선택하세요</option>
+            <option value="seoul">서울시</option>
+            <option value="gyeonggi">경기도</option>
+            <option value="incheon">인천시</option>
+            <option value="etc">기타</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="photo">프로필 사진</label>
+          <input type="file" id="photo" name="photo" class="form-control" accept="image/*">
+        </div>
+        <div class="form-group">
+          <label for="intro">자기소개</label>
+          <textarea id="intro" name="intro" class="form-control" rows="4" placeholder="간단한 자기소개를 적어 주세요"></textarea>
+        </div>
+        <div class="form-group">
+          <label style="font-weight:700"><input type="checkbox" name="agree" id="agree"> 이용약관에 동의합니다<span class="required">*</span></label>
+          <div class="error-msg" id="err-agree"></div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn">가입하기</button>
+          <button type="reset" class="btn gray">다시 작성</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="resultBox" class="card result-box" aria-live="polite">
+      <h2>🎉 <span id="welcomeName"></span>님, 가입을 환영합니다!</h2>
+      <p class="muted">입력하신 정보는 서버로 전송되지 않고 화면에서만 확인됩니다.</p>
+      <table class="info-table"><tbody id="resultTable"></tbody></table>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Copyright 2026. 김성현(2406005). All rights reserved.
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>
