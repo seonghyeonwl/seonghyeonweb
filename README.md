@@ -30,15 +30,17 @@
 | `input` | signup / links | 비밀번호 강도 표시, 사이트 검색 |
 | `reset` | signup | 오류 메시지 초기화 |
 
-## 본인 사진 넣기
-`images/` 폴더에 아래 이름으로 사진을 넣으면 자동으로 표시됩니다. (없으면 기본 아바타가 보입니다)
-- `images/profile1.jpg` — 원본 증명사진 (현재 본인 사진 적용됨)
-- `images/profile2.jpg` — 밝기·색감 보정 사진 (사진 클릭 시 전환)
+## 파일 구조
+폴더 없이 모든 파일(HTML 7개, style.css, JS 5개, 사진)을 저장소 맨 위에 그대로 올립니다.
+
+## 사진
+- `profile1.jpg` — 원본 증명사진 (현재 본인 사진 적용됨)
+- `profile2.jpg` — 밝기·색감 보정 사진 (사진 클릭 시 전환)
 
 ## GitHub Pages 배포
-1. GitHub에서 새 저장소 생성 (예: `my-profile`, Public)
-2. 이 폴더의 파일 전체를 저장소 루트에 업로드 (`index.html`이 최상위에 있어야 함)
-3. 저장소 **Settings → Pages → Branch: `main` / `(root)` → Save**
-4. 1~2분 후 `https://<깃허브아이디>.github.io/my-profile/` 에서 확인
+- 사이트: https://seonghyeonwl.github.io/seonghyeonweb/
+- 저장소: https://github.com/seonghyeonwl/seonghyeonweb
+1. 이 폴더의 파일 전체를 저장소 맨 위에 업로드
+2. 저장소 **Settings → Pages → Branch: `main` / `(root)` → Save**
 
 © 2026 김성현(2406005)

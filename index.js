@@ -9,8 +9,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // 본인 사진: profile1(원본 증명사진), profile2(밝기·색감 보정본)
   const photos = [
-    { src: "images/profile1.jpg", fallback: "images/avatar1.svg", label: "증명사진" },
-    { src: "images/profile2.jpg", fallback: "images/avatar2.svg", label: "밝기·색감 보정 사진" }
+    { src: "profile1.jpg", fallback: "avatar1.svg", label: "증명사진" },
+    { src: "profile2.jpg", fallback: "avatar2.svg", label: "밝기·색감 보정 사진" }
   ];
   let index = 0;
 
