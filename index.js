@@ -1,32 +1,14 @@
 /* =========================================================
    index.html 전용
-   - click   : 프로필 사진 전환 (증명사진 ↔ 보정 사진)
    - 타이핑 효과 : 꿈꾸는 직업이 한 글자씩 써지고 바뀜
    - keydown : 웹 터미널 (Enter 실행, ↑ 이전 명령)
    ========================================================= */
 document.addEventListener("DOMContentLoaded", function () {
-  /* ---------- 사진 전환 (click) ---------- */
+  /* ---------- 프로필 사진 : 파일이 없으면 기본 아바타로 대체 ---------- */
   const photo = document.getElementById("profilePhoto");
-  const caption = document.getElementById("photoCaption");
-  const switchBtn = document.getElementById("photoSwitch");
-  const photos = [
-    { src: "profile1.jpg", fallback: "avatar1.svg", label: "증명사진" },
-    { src: "profile2.jpg", fallback: "avatar2.svg", label: "밝기·색감 보정 사진" }
-  ];
-  let index = 0;
   photo.addEventListener("error", function () {
-    const fb = photos[index].fallback;
-    if (!photo.src.endsWith(fb)) photo.src = fb;
+    if (!photo.src.endsWith("avatar1.svg")) photo.src = "avatar1.svg";
   });
-  function showPhoto(i) {
-    index = i;
-    photo.src = photos[i].src;
-    caption.textContent = photos[i].label + " (클릭하면 전환)";
-  }
-  function nextPhoto() { showPhoto((index + 1) % photos.length); }
-  photo.addEventListener("click", nextPhoto);
-  switchBtn.addEventListener("click", nextPhoto);
-  showPhoto(0);
 
   /* ---------- 타이핑 효과 ---------- */
   const typing = document.getElementById("typing");

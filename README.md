@@ -24,7 +24,7 @@
 ## JavaScript 이벤트
 | 이벤트 | 위치 | 동작 |
 |---|---|---|
-| `click` | 전체 / index | 다크 모드 전환, 프로필 사진 전환(원본↔보정), 관심사 펼치기, 내 정보 채우기 |
+| `click` | 전체 / index | 터미널 모드 · 다크 모드 전환, 관심사 펼치기, 내 정보 채우기 |
 | `submit` | signup | 회원가입 유효성 검사 후 결과 표시 |
 | `change` | timetable | 수업 방식(토요일/온라인) 필터 |
 | `mouseover` / `mouseout` | 전체 | 카드 강조 |
@@ -41,7 +41,6 @@
 - `ill-hiking.svg`, `ill-game.svg`, `ill-devices.svg`, `ill-campus.svg` — 직접 그린 일러스트
 - `hansung.jpg` — 직접 찍은 한성대 사진을 이 이름으로 올리면 학과소개의 캠퍼스 그림 대신 자동으로 표시
 - `profile1.jpg` — 원본 증명사진 (현재 본인 사진 적용됨)
-- `profile2.jpg` — 밝기·색감 보정 사진 (사진 클릭 시 전환)
 
 ## GitHub Pages 배포
 - 사이트: https://seonghyeonwl.github.io/seonghyeonweb/
